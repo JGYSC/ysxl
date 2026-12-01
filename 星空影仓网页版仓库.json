@@ -1,0 +1,39 @@
+
+{
+  "name": "星空影仓网页版全能仓库",
+  "version": "1.0",
+  "notice": "欢迎使用星空影仓网页版，资源持续更新中...",
+  "sources": [
+    {
+      "name": "✨线路1✨",
+      "vodUrl": "https://cdn.jsdelivr.net/gh/JGYSC/xkzl@main/无尽.json",
+     "liveUrl": "https://cdn.jsdelivr.net/gh/JGYSC/xkzl@main/XKDSZBY.txt",
+     "biliUrl": "https://cdn.jsdelivr.net/gh/JGYSC/xkzl@main/XKKT.json",
+     "mvUrl": "https://cdn.jsdelivr.net/gh/JGYSC/xkzl@main/xkMV.json"
+     },
+     {
+       "name":"✨线路2✨", 
+      "vodUrl": "https://cdn.jsdelivr.net/gh/JGYSC/xkzl@main/xkff.json",
+      "liveUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/api/tv.png",
+       "biliUrl": "",
+       "mvUrl": ""
+    },
+    {
+       "name":"✨星空教育✨", 
+      "vodUrl": "https://cdn.jsdelivr.net/gh/JGYSC/xkzl@main/xkwl.json",
+      "liveUrl": "",
+       "biliUrl": "",
+       "mvUrl": ""
+    },
+    {
+       "name":"✨线路3✨", 
+      "vodUrl": "https://cdn.jsdelivr.net/gh/JGYSC/xkzl@main/极速资源.json",
+      "liveUrl": "",
+       "biliUrl": "",
+       "mvUrl": ""
+    }
+   ]
+ }
+
+
+
