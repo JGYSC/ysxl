@@ -1,0 +1,93 @@
+
+{ 
+"urls":[
+        {
+            "url": "https://raw.giteeusercontent.com/JG131-KJ/colorful-life/raw/master/xk.json",
+            "name": "星空资料1"
+        },
+       {"url": "https://raw.giteeusercontent.com/JG131-KJ/colorful-life/raw/master/xkzlxl1.json",
+            "name": "星空资料线路1"
+        },
+    {
+            "url": "https://raw.giteeusercontent.com/JG131-KJ/colorful-life/raw/master/xk.json",
+            "name": "星空资料线路2"
+        },
+   {"url": "https://raw.giteeusercontent.com/JG131-KJ/colorful-life/raw/master/xkzlxl3.json",
+            "name": "星空资料线路3"
+        },
+      {
+            "url": "https://mpimg.cn/down.php/2cdc771c45fce06e66adbf4d30cfd6bd.json&xkzl",
+            "name": "星空资料自用"
+        },
+        {
+      "name": "EasyTV（熵侦）",
+      "url": "https://15318.kstore.space/easytv.jpg"
+    },
+    {
+      "name": "摸鱼儿",
+      "url": "http://www.y456y.com"
+    },
+    {
+      "name": "王二小放牛娃",
+      "url": "http://tvbox.王二小放牛娃.top"
+    },
+    {
+      "name": "菜妮丝",
+      "url": "https://tv.菜妮丝.top"
+    },
+    {
+      "name": "嗷呜",
+      "url": "https://9763.kstore.space/aowu.json"
+    },
+    {
+      "name": "香雅情",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json"
+    },
+    {
+      "name": "哈基米",
+      "url": "https://17264.kstore.space/哈基米.png"
+    },
+    {
+      "name": "林中小屋",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/Tattoo/refs/heads/main/OK/okys.json"
+    },
+    {
+      "name": "玄珠",
+      "url": "https://jihulab.com/xuanzhuapp/xzys/-/raw/main/xzvip.json"
+    },
+        {
+            "url": "https://700sjro44343.vicp.fun/240731/one/",
+            "name": "欧歌"
+        },
+       {
+			"name": "南风",
+			"url": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json"},
+        {"url": "https://mpimg.cn/down.php/9329251ff1192b618927f217a99b9bc8.&xkzl",
+            "name": "星空影仓线路2"
+        },
+   {"url": "https://www.panurl.cn/down.php/6dfee1870bac0f3cb81c468adf479674.json&xkzl",
+            "name": "星空影仓线路3"
+        },
+  {"url": "https://gh-proxy.com/https://raw.githubusercontent.com/JGYSC/ysxl/master/xkapi.json",
+            "name": "星空影仓线路4"
+        },    
+{"url": "https://mpimg.cn/down.php/bf04cfc80630a8dde0749f5c8f79eaa3.json&xkzl",
+            "name": "星空影仓线路备用1"
+        },
+{"url": "https://raw.giteeusercontent.com/JG131-KJ/colorful-life/raw/master/xkapi.json",
+            "name": "星空影仓线路备用2"
+        },      
+{"url": "https://gh-proxy.com/https://raw.githubusercontent.com/JGYSC/-/master/%E5%88%86%E4%BA%AB.json",
+            "name": "星空影仓线路备用3"
+        },
+{"url": "clan://localhost/TVBoxXKYC/本地【星空资料】/api.json",
+            "name": "本地【星空资料】"
+        },
+{"url": "clan://localhost/TVBoxXKYC/本地【星空影院】/api.json",
+            "name": "本地【星空影院】"
+        },
+{"url": "clan://localhost/TVBoxXKYC/本地【星空VIP】/api.json",
+            "name": "本地【星空VIP】"
+        }
+        ]
+}
