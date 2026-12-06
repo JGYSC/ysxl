@@ -1,0 +1,1507 @@
+
+
+    <main class="main-middle index-wrap">
+        <!-- logo、 搜索 -->
+        <div class="logo-search container">
+            <a href="/" class="pc"><img src="/static/assets/images/logo.png" alt="DJ耶耶耶网"></a>
+            <form action="/search.php" class="">
+			    <select name="ac" class="ssu"><option value="dj">舞曲</option><option value="dy">视频</option><!--option value ="mc">麦词</option--></select>
+                <input type="text" name="key" placeholder="输入搜索关键词" onclick="tools.inputClick(this)">
+                <button class="btn" type="submit"><img src="/static/assets/images/icons/search.png" class="" alt="搜索">搜索</button>
+            </form>
+        </div>
+
+        <!-- 导航 -->
+        <nav class="container" id="menu">
+            <ul class="nav">
+
+                <li class="nav-item active">
+                    <a href="/">首页</a>
+                </li>
+                <li class="nav-item ">
+                    <a href="/chuanshao/x_1.html">串烧舞曲</a>
+                    <dl class="nav-child"> 
+                    
+                    <dd><a href="/manyao/x_1.html">慢摇串烧</a></dd>
+                    
+                    <dd><a href="/jinbao/x_1.html">劲爆串烧</a></dd>
+                    
+                    <dd><a href="/mange/x_1.html">慢歌连版</a></dd>
+                    
+                    </dl>
+                </li>
+
+                <li class="nav-item ">
+                    <a href="/zhongwen/x_1.html">中文舞曲</a>
+                </li>
+
+                <li class="nav-item ">
+                    <a href="/waiyu/x_1.html">外文舞曲</a>
+                </li>
+
+                <li class="nav-item ">
+                    <a href="/jiaoyi/">交谊舞曲</a>
+                    <dl class="nav-child"> 
+                    <dd><a href="/jiaoyi/x_1.html">最新发布</a></dd>
+                    </dl>
+                </li>
+                <!--li class="nav-item ">
+                    <a href="/hanmai/">喊麦舞曲</a>
+                    <dl class="nav-child"> 
+                    <dd><a href="/hanmai/x_1.html">最新发布</a></dd>
+                    </dl>
+                </li-->
+                <li class="nav-item ">
+                    <a href="/shipin/">视频舞曲</a>
+                    <dl class="nav-child"> 
+                    
+                    <dd><a href="/shipin/chezai/x_1.html">车载视频</a></dd>
+                    
+                    
+                    <dd><a href="/sp/yedian/x_1.html">夜店视频</a></dd>
+                    
+                    <dd><a href="/sp/rewu/x_1.html">热舞视频</a></dd>
+                    
+                    <dd><a href="/sp/wuqu/x_1.html">舞曲视频</a></dd>
+                    
+                    <dd><a href="/sp/dadie/x_1.html">打碟视频</a></dd>
+                    
+                    <dd><a href="/sp/chemo/x_1.html">车模视频</a></dd>
+                    
+                    <dd><a href="/sp/guowai/x_1.html">国外视频</a></dd>
+                    
+                    <dd><a href="/sp/chuanshao/x_1.html">串烧视频</a></dd>
+                    
+                    <dd><a href="/sp/xiezhen/x_1.html">写真视频</a></dd>
+                    
+                    </dl>
+                </li>
+                <!--li class="nav-item ">
+                    <a href="/maici/">MC麦词</a>
+                    <dl class="nav-child"> 
+                    
+                    </dl>
+                </li-->
+                <li class="nav-item ">
+                    <a href="/gdlist/remen/1.html">热门歌单</a>
+                    <dl class="nav-child"> 
+                    <dd><a href="/gdlist/zuixin/1.html">最新加入</a></dd>
+                    <dd><a href="/gdlist/xuijin/1.html">最近更新</a></dd>
+                    <dd><a href="/gdlist/remen/1.html">热门榜单</a></dd>
+                    </dl>
+                </li>
+                <li class="nav-item ">
+                    <a href="/zjlist/remen/1.html">热门专辑</a>
+                    <dl class="nav-child"> 
+                    <dd><a href="/zjlist/zuixin/1.html">最新发布</a></dd>
+                    <dd><a href="/zjlist/zuijin/1.html">最近更新</a></dd>
+                    <dd><a href="/zjlist/remen/1.html">热门榜单</a></dd>
+                    <dd><a href="/tagslist/rmgs/1.html">热门歌手</a></dd>
+                    <dd><a href="/tagslist/rmbq/1.html">热门标签</a></dd>
+                    </dl>
+                </li>
+                <li class="mobile nav-item icon">
+                    <a href="/i/system/index/">会员中心</a>
+                    <dl class="nav-child">
+                        <dd><a href="/i/user/register/">免费注册</a></dd>
+                        <dd><a href="/i/user/login/">会员登录</a></dd>
+                    </dl>
+                </li>
+
+            </ul>
+        </nav>
+    <!-- 移动端 顶部导航 -->
+    <div class="mobile-nav">
+        <div class="left">
+            <img src="/static/assets/images/mobile/logo.png" alt="DJ耶耶耶网" class="logo">
+            <i class="icon-menu" onclick="tools.showLeftMenu('#menu')"></i>
+        </div>
+
+        <div class="center"><span>车载视频</span></div>
+        <div class="right" onclick="tools.togglePopup('.main-types')">
+            筛选<i class="icon-img sx"></i>
+        </div>
+    </div>
+        <section class="container middle-main list-page layui-form">
+            <div class="pc crumbs">
+                <div class="pc">
+                    当前位置：<a href="/">首页</a> &gt; <a href="/shipin/chezai/x_1.html" title="车载视频">车载视频</a> &gt;最新发布
+					</div>
+            </div>
+            <div class="introduction">
+            <div class="main-types">
+                <div class="type-item">
+                    <span>分类</span>
+					 <a href="/shipin/chezai/x_1.html" class="selected">车载视频</a>
+                    
+                    <a href="/sp/yedian/x_1.html">夜店视频</a>
+                    
+                    <a href="/sp/rewu/x_1.html">热舞视频</a>
+                    
+                    <a href="/sp/wuqu/x_1.html">舞曲视频</a>
+                    
+                    <a href="/sp/xiezhen/x_1.html">写真视频</a>
+                    
+                    <a href="/sp/guowai/x_1.html">国外视频</a>
+                    
+                    <a href="/sp/dadie/x_1.html">打碟视频</a>
+                    
+                    <a href="/sp/chemo/x_1.html">车模视频</a>
+                    
+                    <a href="/sp/chuanshao/x_1.html">串烧视频</a>
+                    
+                </div>
+                <div class="type-item">
+                    <span>选项</span>
+                    <a href="/shipin/chezai/x_1.html" class="selected">最新发布</a>
+                    <a href="/shipin/chezai/j_1.html">精品推荐</a>
+                    <a href="/shipin/chezai/r_1.html">昨日榜单</a>
+                    <a href="/shipin/chezai/z_1.html">本周榜单</a>
+                    <a href="/shipin/chezai/y_1.html">本月榜单</a>
+                    <a href="/shipin/chezai/d_1.html">年度榜单</a>
+                    <a href="/shipin/chezai/c_1.html">收藏榜单</a>
+                    <a href="/shipin/chezai/i_1.html">下载榜单</a>
+                </div>
+            </div>
+</div>
+        </section>
+        <section class="container middle-main no-bg no-pd">
+            <div class="middle-main__left">
+                <div class="main-title tab-header">
+                    车载视频
+                    <div class="btns">
+                     <a href="/shipin/chezai/x_1.html" class="btn  active">最新发布</a>
+                    </div>
+                </div>
+                <!-- 视频列表 -->
+                <div class="tab-body station-list">
+                    <ul class="clear-fix">
+					
+							<li>
+							<a href="/shipin/15570.html" title="李佳薇-甲乙丙丁-吴川Dj幻影-车载夜店DJ视频">
+							<img src="/upload/spsj/2026/11/25/15570.jpg" alt="李佳薇-甲乙丙丁-吴川Dj幻影-车载夜店DJ视频">
+							<div class="station-list__title">李佳薇-甲乙丙丁-吴川Dj幻影-车载夜店DJ视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(15570)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/15569.html" title="烟嗓超哥-在不该动情的年纪爱上你-南宁Dj大富 Electro 2026 男声">
+							<img src="/upload/spsj/2026/11/24/15569.jpg" alt="烟嗓超哥-在不该动情的年纪爱上你-南宁Dj大富 Electro 2026 男声">
+							<div class="station-list__title">烟嗓超哥-在不该动情的年纪爱上你-南宁Dj大富 Electro 2026 男声</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(15569)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/15568.html" title="嘉欣-唉声叹气-Dj阿良 Electro 2026 粤语 女声">
+							<img src="/upload/spsj/2026/11/24/15568.jpg" alt="嘉欣-唉声叹气-Dj阿良 Electro 2026 粤语 女声">
+							<div class="station-list__title">嘉欣-唉声叹气-Dj阿良 Electro 2026 粤语 女声</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(15568)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/15567.html" title="就别管那么多-烟嗓男生-DJ小赫赫-车载夜店DJ视频">
+							<img src="/upload/spsj/2026/11/24/15567.jpg" alt="就别管那么多-烟嗓男生-DJ小赫赫-车载夜店DJ视频">
+							<div class="station-list__title">就别管那么多-烟嗓男生-DJ小赫赫-车载夜店DJ视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(15567)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/15566.html" title="宝贝对不起-毛辣角-DJ版-车载派对DJ舞曲视频">
+							<img src="/upload/spsj/2026/11/18/15566.jpg" alt="宝贝对不起-毛辣角-DJ版-车载派对DJ舞曲视频">
+							<div class="station-list__title">宝贝对不起-毛辣角-DJ版-车载派对DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(15566)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/15565.html" title="熬过冬天熬不过思念-刘雨凌 唐一-DJ思念-车载DJ舞曲视频">
+							<img src="/upload/spsj/2026/11/18/15565.jpg" alt="熬过冬天熬不过思念-刘雨凌 唐一-DJ思念-车载DJ舞曲视频">
+							<div class="station-list__title">熬过冬天熬不过思念-刘雨凌 唐一-DJ思念-车载DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(15565)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/15564.html" title="何人来渡我-空城旧梦-DJ版-车载美女热舞视频">
+							<img src="/upload/spsj/2026/11/18/15564.jpg" alt="何人来渡我-空城旧梦-DJ版-车载美女热舞视频">
+							<div class="station-list__title">何人来渡我-空城旧梦-DJ版-车载美女热舞视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(15564)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/15563.html" title="低音沉途-男声-DJ铁柱-车载美女热舞视频">
+							<img src="/upload/spsj/2026/11/18/15563.jpg" alt="低音沉途-男声-DJ铁柱-车载美女热舞视频">
+							<div class="station-list__title">低音沉途-男声-DJ铁柱-车载美女热舞视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(15563)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/15562.html" title="不敢梦到的人-刘雨凌 唐一-DJ版-车载美女热舞视频">
+							<img src="/upload/spsj/2026/11/18/15562.jpg" alt="不敢梦到的人-刘雨凌 唐一-DJ版-车载美女热舞视频">
+							<div class="station-list__title">不敢梦到的人-刘雨凌 唐一-DJ版-车载美女热舞视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(15562)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/15560.html" title="熬过冬天熬不过思念-六小乐-DJ阿远-车载DJ舞曲视频">
+							<img src="/upload/spsj/2026/11/11/15560.jpg" alt="熬过冬天熬不过思念-六小乐-DJ阿远-车载DJ舞曲视频">
+							<div class="station-list__title">熬过冬天熬不过思念-六小乐-DJ阿远-车载DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(15560)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/15559.html" title="爱之初体验-毛辣角-DJ版-车载派对DJ舞曲视频">
+							<img src="/upload/spsj/2026/11/11/15559.jpg" alt="爱之初体验-毛辣角-DJ版-车载派对DJ舞曲视频">
+							<div class="station-list__title">爱之初体验-毛辣角-DJ版-车载派对DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(15559)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/15558.html" title="爱到卑微也是罪-九红-DJ版-车载美女热舞视频">
+							<img src="/upload/spsj/2026/11/11/15558.jpg" alt="爱到卑微也是罪-九红-DJ版-车载美女热舞视频">
+							<div class="station-list__title">爱到卑微也是罪-九红-DJ版-车载美女热舞视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(15558)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/15557.html" title="恭城DJ冷漠-泰语坏蛋FK咚鼓实录拉音串烧">
+							<img src="/upload/spsj/2026/08/21/15557.jpg" alt="恭城DJ冷漠-泰语坏蛋FK咚鼓实录拉音串烧">
+							<div class="station-list__title">恭城DJ冷漠-泰语坏蛋FK咚鼓实录拉音串烧</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(15557)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/15556.html" title="分手就分手-小山 东来东往-Dj培仔 Electro-车载美女热舞视频">
+							<img src="/upload/spsj/2026/07/20/15556.jpg" alt="分手就分手-小山 东来东往-Dj培仔 Electro-车载美女热舞视频">
+							<div class="station-list__title">分手就分手-小山 东来东往-Dj培仔 Electro-车载美女热舞视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(15556)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/15555.html" title="今生最爱-王程明-DjBIN Electro-车载美女热舞视频">
+							<img src="/upload/spsj/2026/07/20/15555.jpg" alt="今生最爱-王程明-DjBIN Electro-车载美女热舞视频">
+							<div class="station-list__title">今生最爱-王程明-DjBIN Electro-车载美女热舞视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(15555)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/15554.html" title="断了乱了-庄心妍-Dj炮哥 ProgHouse-车载夜店DJ视频">
+							<img src="/upload/spsj/2026/07/20/15554.jpg" alt="断了乱了-庄心妍-Dj炮哥 ProgHouse-车载夜店DJ视频">
+							<div class="station-list__title">断了乱了-庄心妍-Dj炮哥 ProgHouse-车载夜店DJ视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(15554)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/15553.html" title="被抛弃的人-韩信-Dj文少 Electro V2-车载夜店DJ视频">
+							<img src="/upload/spsj/2026/07/20/15553.jpg" alt="被抛弃的人-韩信-Dj文少 Electro V2-车载夜店DJ视频">
+							<div class="station-list__title">被抛弃的人-韩信-Dj文少 Electro V2-车载夜店DJ视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(15553)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/15552.html" title="爆了-古巨基-Dj小永 Electro 粤语-车载美女热舞视频">
+							<img src="/upload/spsj/2026/07/20/15552.jpg" alt="爆了-古巨基-Dj小永 Electro 粤语-车载美女热舞视频">
+							<div class="station-list__title">爆了-古巨基-Dj小永 Electro 粤语-车载美女热舞视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(15552)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/15551.html" title="Avi-mp4-你看你看月亮的脸-大头针-Dj生生 Electro-车载夜店DJ视频">
+							<img src="/upload/spsj/2026/03/24/15551.jpg" alt="Avi-mp4-你看你看月亮的脸-大头针-Dj生生 Electro-车载夜店DJ视频">
+							<div class="station-list__title">Avi-mp4-你看你看月亮的脸-大头针-Dj生生 Electro-车载夜店DJ视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(15551)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/15550.html" title="Avi-mp4-不让我的眼泪陪我过夜-大头针-高州Dj阿斌 Electro-车载夜店视频">
+							<img src="/upload/spsj/2026/03/24/15550.jpg" alt="Avi-mp4-不让我的眼泪陪我过夜-大头针-高州Dj阿斌 Electro-车载夜店视频">
+							<div class="station-list__title">Avi-mp4-不让我的眼泪陪我过夜-大头针-高州Dj阿斌 Electro-车载夜店视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(15550)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/15549.html" title="Avi-mp4-只想一生跟你走-张学友-恩平Dj阿鹏 Electro-车载夜店DJ视频">
+							<img src="/upload/spsj/2026/03/23/15549.jpg" alt="Avi-mp4-只想一生跟你走-张学友-恩平Dj阿鹏 Electro-车载夜店DJ视频">
+							<div class="station-list__title">Avi-mp4-只想一生跟你走-张学友-恩平Dj阿鹏 Electro-车载夜店DJ视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(15549)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/15548.html" title="Avi-mp4-等你等到我心痛-张学友-Dj阿衍 DjKason Electro-车载夜店DJ视频">
+							<img src="/upload/spsj/2026/03/23/15548.jpg" alt="Avi-mp4-等你等到我心痛-张学友-Dj阿衍 DjKason Electro-车载夜店DJ视频">
+							<div class="station-list__title">Avi-mp4-等你等到我心痛-张学友-Dj阿衍 DjKason Electro-车载夜店DJ视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(15548)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/15547.html" title="Avi-mp4-月亮里的阿妹-湘西深山乐队-Dj小锦 ProgHouse 合唱-车载夜店DJ视频">
+							<img src="/upload/spsj/2026/02/07/15547.jpg" alt="Avi-mp4-月亮里的阿妹-湘西深山乐队-Dj小锦 ProgHouse 合唱-车载夜店DJ视频">
+							<div class="station-list__title">Avi-mp4-月亮里的阿妹-湘西深山乐队-Dj小锦 ProgHouse 合唱-车载夜店DJ视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(15547)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/15546.html" title="Avi-mp4-心上人-桑杰才让-DJ版-车载DJ舞曲视频">
+							<img src="/upload/spsj/2026/02/07/15546.jpg" alt="Avi-mp4-心上人-桑杰才让-DJ版-车载DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-心上人-桑杰才让-DJ版-车载DJ舞曲视频</div>
+							</a>
+							  </div>
+                <!-- 视频列表 -->
+                <div class="tab-body station-list">
+                    <ul class="clear-fix">
+					
+							<li>
+							<a href="/shipin/12444.html" title="Avi-mp4-今生缘-王子约-DJ炮哥-车载派对舞曲视频">
+							<img src="/upload/spsj/2022/03/22/12444.jpg" alt="Avi-mp4-今生缘-王子约-DJ炮哥-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-今生缘-王子约-DJ炮哥-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(12444)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/12442.html" title="Avi-mp4-兄弟有事你就说-杨天-马明-DJ阿远-车载派对舞曲视频">
+							<img src="/upload/spsj/2022/03/22/12442.jpg" alt="Avi-mp4-兄弟有事你就说-杨天-马明-DJ阿远-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-兄弟有事你就说-杨天-马明-DJ阿远-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(12442)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/12412.html" title="Avi-mp4-爱就爱了-陈琳-DJ阿福-车载派对舞曲视频">
+							<img src="/upload/spsj/2022/02/27/12412.jpg" alt="Avi-mp4-爱就爱了-陈琳-DJ阿福-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-爱就爱了-陈琳-DJ阿福-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(12412)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/12312.html" title="Avi-mp4-占有-夕爷-DJcandy-车载派对舞曲视频">
+							<img src="/upload/spsj/2021/12/29/12312.jpg" alt="Avi-mp4-占有-夕爷-DJcandy-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-占有-夕爷-DJcandy-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(12312)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/12217.html" title="Avi-mp4-梦里全是你的温柔-听月-DJ默涵-车载派对舞曲视频">
+							<img src="/upload/spsj/2021/12/13/12217.jpg" alt="Avi-mp4-梦里全是你的温柔-听月-DJ默涵-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-梦里全是你的温柔-听月-DJ默涵-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(12217)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/12213.html" title="Avi-mp4-红尘笑-小阿枫-DJAw-车载派对舞曲视频">
+							<img src="/upload/spsj/2021/12/13/12213.jpg" alt="Avi-mp4-红尘笑-小阿枫-DJAw-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-红尘笑-小阿枫-DJAw-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(12213)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/12195.html" title="Avi-mp4-叹红尘-溜溜蛋-DJ阿卓-车载派对舞曲视频">
+							<img src="/upload/spsj/2021/12/13/12195.jpg" alt="Avi-mp4-叹红尘-溜溜蛋-DJ阿卓-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-叹红尘-溜溜蛋-DJ阿卓-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(12195)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/12167.html" title="Avi-mp4-怨苍天变了心-小鬼阿秋-DJ花哨-车载派对舞曲视频">
+							<img src="/upload/spsj/2021/12/13/12167.jpg" alt="Avi-mp4-怨苍天变了心-小鬼阿秋-DJ花哨-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-怨苍天变了心-小鬼阿秋-DJ花哨-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(12167)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/12149.html" title="Avi-mp4-从此以后-门小强-DJheap九天-车载派对舞曲视频">
+							<img src="/upload/spsj/2021/12/13/12149.jpg" alt="Avi-mp4-从此以后-门小强-DJheap九天-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-从此以后-门小强-DJheap九天-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(12149)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/12146.html" title="Avi-mp4-阿拉斯加海湾-蓝心羽-DJ阿遣-车载派对舞曲视频">
+							<img src="/upload/spsj/2021/12/13/12146.jpg" alt="Avi-mp4-阿拉斯加海湾-蓝心羽-DJ阿遣-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-阿拉斯加海湾-蓝心羽-DJ阿遣-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(12146)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/12101.html" title="Avi-mp4-独家情话-许佳慧-jiangx-车载派对舞曲视频">
+							<img src="/upload/spsj/2021/10/22/12101.jpg" alt="Avi-mp4-独家情话-许佳慧-jiangx-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-独家情话-许佳慧-jiangx-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(12101)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/12100.html" title="Avi-mp4-我相信我能飞-马磊-DJ阿远-车载派对舞曲视频">
+							<img src="/upload/spsj/2021/10/22/12100.jpg" alt="Avi-mp4-我相信我能飞-马磊-DJ阿远-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-我相信我能飞-马磊-DJ阿远-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(12100)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/12080.html" title="Avi-mp4-兄弟抱一下-庞龙-DJ十三-车载派对舞曲视频">
+							<img src="/upload/spsj/2021/10/12/12080.jpg" alt="Avi-mp4-兄弟抱一下-庞龙-DJ十三-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-兄弟抱一下-庞龙-DJ十三-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(12080)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/12058.html" title="Avi-mp4-重要的事情要说三遍-龙梅子-cn-车载派对舞曲视频">
+							<img src="/upload/spsj/2021/10/12/12058.jpg" alt="Avi-mp4-重要的事情要说三遍-龙梅子-cn-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-重要的事情要说三遍-龙梅子-cn-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(12058)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/12007.html" title="Avi-mp4-爱情主演-莫露露-聚龙音响-车载派对舞曲视频">
+							<img src="/upload/spsj/2021/10/12/12007.jpg" alt="Avi-mp4-爱情主演-莫露露-聚龙音响-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-爱情主演-莫露露-聚龙音响-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(12007)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11959.html" title="Avi-mp4-一半清醒一半醉-黄静美-乔洋-DJ刘超-车载派对舞曲视频">
+							<img src="/upload/spsj/2021/08/13/11959.jpg" alt="Avi-mp4-一半清醒一半醉-黄静美-乔洋-DJ刘超-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-一半清醒一半醉-黄静美-乔洋-DJ刘超-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11959)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11898.html" title="Avi-mp4-那个人-周延英-DJ阿帆-车载美女写真视频">
+							<img src="/upload/spsj/2021/08/13/11898.jpg" alt="Avi-mp4-那个人-周延英-DJ阿帆-车载美女写真视频">
+							<div class="station-list__title">Avi-mp4-那个人-周延英-DJ阿帆-车载美女写真视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11898)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11891.html" title="Avi-mp4-我要带你去流浪-海生-DJ沈念-车载派对舞曲视频">
+							<img src="/upload/spsj/2021/08/13/11891.jpg" alt="Avi-mp4-我要带你去流浪-海生-DJ沈念-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-我要带你去流浪-海生-DJ沈念-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11891)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11884.html" title="Avi-mp4-上帝是女孩-Dark黄-车载派对舞曲视频">
+							<img src="/upload/spsj/2021/08/13/11884.jpg" alt="Avi-mp4-上帝是女孩-Dark黄-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-上帝是女孩-Dark黄-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11884)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11869.html" title="Avi-mp4-光年之外-锦零-DJ阿福-车载派对舞曲视频">
+							<img src="/upload/spsj/2021/08/13/11869.jpg" alt="Avi-mp4-光年之外-锦零-DJ阿福-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-光年之外-锦零-DJ阿福-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11869)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11781.html" title="Avi-mp4-爱拼才会赢-卓依婷-林正桦-DJ名龙-车载美女DJ视频">
+							<img src="/upload/spsj/2021/05/22/11781.jpg" alt="Avi-mp4-爱拼才会赢-卓依婷-林正桦-DJ名龙-车载美女DJ视频">
+							<div class="station-list__title">Avi-mp4-爱拼才会赢-卓依婷-林正桦-DJ名龙-车载美女DJ视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11781)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11730.html" title="Avi-mp4-下一个路口遇见你-覃浩-DJ贺仔-车载派对舞曲视频">
+							<img src="/upload/spsj/2021/03/29/11730.jpg" alt="Avi-mp4-下一个路口遇见你-覃浩-DJ贺仔-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-下一个路口遇见你-覃浩-DJ贺仔-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11730)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11722.html" title="Avi-mp4-我选择退出-刘增瞳-DJ伟伟-车载派对舞曲视频">
+							<img src="/upload/spsj/2021/03/29/11722.jpg" alt="Avi-mp4-我选择退出-刘增瞳-DJ伟伟-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-我选择退出-刘增瞳-DJ伟伟-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11722)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11681.html" title="Avi-mp4-我不能哭我不能哭-小燕子-DJ何鹏-车载派对舞曲视频">
+							<img src="/upload/spsj/2021/03/29/11681.jpg" alt="Avi-mp4-我不能哭我不能哭-小燕子-DJ何鹏-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-我不能哭我不能哭-小燕子-DJ何鹏-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11681)"></i></div>
+							</div>
+							</li>
+		 <!-- 视频列表 -->
+                <div class="tab-body station-list">
+                    <ul class="clear-fix">
+					
+							<li>
+							<a href="/shipin/11664.html" title="Avi-mp4-不如来饮酒-花僮-DJ阿福-车载夜店DJ视频">
+							<img src="/upload/spsj/2021/03/29/11664.jpg" alt="Avi-mp4-不如来饮酒-花僮-DJ阿福-车载夜店DJ视频">
+							<div class="station-list__title">Avi-mp4-不如来饮酒-花僮-DJ阿福-车载夜店DJ视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11664)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11655.html" title="Avi-mp4-我太难了-尹晓芸-DJ阿帆-车载派对舞曲视频">
+							<img src="/upload/spsj/2021/03/29/11655.jpg" alt="Avi-mp4-我太难了-尹晓芸-DJ阿帆-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-我太难了-尹晓芸-DJ阿帆-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11655)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11632.html" title="Avi-mp4-求求你原谅我-胡永-DJ何鹏-车载DJ舞曲视频">
+							<img src="/upload/spsj/2021/01/18/11632.jpg" alt="Avi-mp4-求求你原谅我-胡永-DJ何鹏-车载DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-求求你原谅我-胡永-DJ何鹏-车载DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11632)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11619.html" title="Avi-mp4-这个地方你也来过-大哲-DJ晓凯-车载DJ舞曲视频">
+							<img src="/upload/spsj/2021/01/18/11619.jpg" alt="Avi-mp4-这个地方你也来过-大哲-DJ晓凯-车载DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-这个地方你也来过-大哲-DJ晓凯-车载DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11619)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11596.html" title="Avi-mp4-杀手锏-金久哲-DJ何鹏-车载派对舞曲视频">
+							<img src="/upload/spsj/2021/01/18/11596.jpg" alt="Avi-mp4-杀手锏-金久哲-DJ何鹏-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-杀手锏-金久哲-DJ何鹏-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11596)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11583.html" title="Avi-mp4-最美的爱恋-龙岩-小娜扎-DJ何鹏-车载夜店DJ视频">
+							<img src="/upload/spsj/2021/01/18/11583.jpg" alt="Avi-mp4-最美的爱恋-龙岩-小娜扎-DJ何鹏-车载夜店DJ视频">
+							<div class="station-list__title">Avi-mp4-最美的爱恋-龙岩-小娜扎-DJ何鹏-车载夜店DJ视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11583)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11564.html" title="Avi-mp4-走路一阵风-马雨梵-DJ何鹏-车载派对舞曲视频">
+							<img src="/upload/spsj/2021/01/18/11564.jpg" alt="Avi-mp4-走路一阵风-马雨梵-DJ何鹏-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-走路一阵风-马雨梵-DJ何鹏-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11564)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11562.html" title="Avi-mp4-画家-岑雨桥-崔伟立-DJ何鹏-车载DJ舞曲视频">
+							<img src="/upload/spsj/2021/01/18/11562.jpg" alt="Avi-mp4-画家-岑雨桥-崔伟立-DJ何鹏-车载DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-画家-岑雨桥-崔伟立-DJ何鹏-车载DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11562)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11552.html" title="Avi-mp4-如果爱是一种伤害-海生-DJcandy-车载DJ舞曲视频">
+							<img src="/upload/spsj/2021/01/18/11552.jpg" alt="Avi-mp4-如果爱是一种伤害-海生-DJcandy-车载DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-如果爱是一种伤害-海生-DJcandy-车载DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11552)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11364.html" title="Avi-mp4-欧巴我不傻-夕西-DjQuan-车载美女热舞视频">
+							<img src="/upload/spsj/2020/09/13/11364.jpg" alt="Avi-mp4-欧巴我不傻-夕西-DjQuan-车载美女热舞视频">
+							<div class="station-list__title">Avi-mp4-欧巴我不傻-夕西-DjQuan-车载美女热舞视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11364)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11351.html" title="Avi-mp4-言不由衷-小倩-DJ九天-车载舞曲视频">
+							<img src="/upload/spsj/2020/09/13/11351.jpg" alt="Avi-mp4-言不由衷-小倩-DJ九天-车载舞曲视频">
+							<div class="station-list__title">Avi-mp4-言不由衷-小倩-DJ九天-车载舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11351)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11338.html" title="Avi-mp4-玩物-白沐兮-DJcandy-车载美女热舞视频">
+							<img src="/upload/spsj/2020/09/13/11338.jpg" alt="Avi-mp4-玩物-白沐兮-DJcandy-车载美女热舞视频">
+							<div class="station-list__title">Avi-mp4-玩物-白沐兮-DJcandy-车载美女热舞视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11338)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11272.html" title="Avi-mp4-等你下课-冯提莫-DJLanCe-车载美女热舞视频">
+							<img src="/upload/spsj/2020/08/19/11272.jpg" alt="Avi-mp4-等你下课-冯提莫-DJLanCe-车载美女热舞视频">
+							<div class="station-list__title">Avi-mp4-等你下课-冯提莫-DJLanCe-车载美女热舞视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11272)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11269.html" title="Avi-mp4-别问我是谁-王馨平-MCYY-车载DJ舞曲视频">
+							<img src="/upload/spsj/2020/08/19/11269.jpg" alt="Avi-mp4-别问我是谁-王馨平-MCYY-车载DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-别问我是谁-王馨平-MCYY-车载DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11269)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11211.html" title="Avi-mp4-装什么装-修博苧-DJ何鹏-车载DJ舞曲视频">
+							<img src="/upload/spsj/2020/06/17/11211.jpg" alt="Avi-mp4-装什么装-修博苧-DJ何鹏-车载DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-装什么装-修博苧-DJ何鹏-车载DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11211)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11198.html" title="Avi-mp4-飘泊人间-倪晓峰-DJ阿圣-车载派对舞曲视频">
+							<img src="/upload/spsj/2020/06/17/11198.jpg" alt="Avi-mp4-飘泊人间-倪晓峰-DJ阿圣-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-飘泊人间-倪晓峰-DJ阿圣-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11198)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11193.html" title="Avi-mp4-男人不该让女人泪流-刘牧-DJ何鹏-车载DJ舞曲视频">
+							<img src="/upload/spsj/2020/06/17/11193.jpg" alt="Avi-mp4-男人不该让女人泪流-刘牧-DJ何鹏-车载DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-男人不该让女人泪流-刘牧-DJ何鹏-车载DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11193)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11184.html" title="Avi-mp4-飞-龙梅子-DJ何鹏-车载DJ舞曲视频">
+							<img src="/upload/spsj/2020/06/17/11184.jpg" alt="Avi-mp4-飞-龙梅子-DJ何鹏-车载DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-飞-龙梅子-DJ何鹏-车载DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11184)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11180.html" title="Avi-mp4-等了那么久-姚大-DJ何鹏-车载派对舞曲视频">
+							<img src="/upload/spsj/2020/06/17/11180.jpg" alt="Avi-mp4-等了那么久-姚大-DJ何鹏-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-等了那么久-姚大-DJ何鹏-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11180)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11146.html" title="Avi-mp4-有多少像我这样的女人-孙艺琪-DJ何鹏-车载DJ舞曲视频">
+							<img src="/upload/spsj/2020/04/28/11146.jpg" alt="Avi-mp4-有多少像我这样的女人-孙艺琪-DJ何鹏-车载DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-有多少像我这样的女人-孙艺琪-DJ何鹏-车载DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11146)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11119.html" title="Avi-mp4-入骨相思谁人懂-龙飞-DJ何鹏-车载派对舞曲视频">
+							<img src="/upload/spsj/2020/04/28/11119.jpg" alt="Avi-mp4-入骨相思谁人懂-龙飞-DJ何鹏-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-入骨相思谁人懂-龙飞-DJ何鹏-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11119)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11117.html" title="Avi-mp4-错过了爱我的人-南宫嘉俊-DJ何鹏-车载DJ舞曲视频">
+							<img src="/upload/spsj/2020/04/28/11117.jpg" alt="Avi-mp4-错过了爱我的人-南宫嘉俊-DJ何鹏-车载DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-错过了爱我的人-南宫嘉俊-DJ何鹏-车载DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11117)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11092.html" title="Avi-mp4-只想做你的新娘-刘美儿-DJ何鹏-车载派对舞曲视频">
+							<img src="/upload/spsj/2020/04/28/11092.jpg" alt="Avi-mp4-只想做你的新娘-刘美儿-DJ何鹏-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-只想做你的新娘-刘美儿-DJ何鹏-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11092)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11057.html" title="Avi-mp4-有一种情叫相逢恨晚-秋裤大叔-DJ何鹏-车载派对DJ舞曲视频">
+							<img src="/upload/spsj/2020/03/13/11057.jpg" alt="Avi-mp4-有一种情叫相逢恨晚-秋裤大叔-DJ何鹏-车载派对DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-有一种情叫相逢恨晚-秋裤大叔-DJ何鹏-车载派对DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11057)"></i></div>
+							</div>
+							</li>
+							
+    <!-- 视频列表 -->
+                <div class="tab-body station-list">
+                    <ul class="clear-fix">
+					
+							<li>
+							<a href="/shipin/11049.html" title="Avi-mp4-意冷心灰-暴林-DJ何鹏-车载派对舞曲视频">
+							<img src="/upload/spsj/2020/03/13/11049.jpg" alt="Avi-mp4-意冷心灰-暴林-DJ何鹏-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-意冷心灰-暴林-DJ何鹏-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11049)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11048.html" title="Avi-mp4-带我去看海-张冬玲-DJ何鹏-车载派对舞曲视频">
+							<img src="/upload/spsj/2020/03/13/11048.jpg" alt="Avi-mp4-带我去看海-张冬玲-DJ何鹏-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-带我去看海-张冬玲-DJ何鹏-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11048)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11036.html" title="Avi-mp4-爱情不是传说-唐薇-樊少华-DJ何鹏-车载派对DJ舞曲视频">
+							<img src="/upload/spsj/2020/03/13/11036.jpg" alt="Avi-mp4-爱情不是传说-唐薇-樊少华-DJ何鹏-车载派对DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-爱情不是传说-唐薇-樊少华-DJ何鹏-车载派对DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11036)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11031.html" title="Avi-mp4-遗憾-是你大哥阿-DJ大街-车载派对舞曲视频">
+							<img src="/upload/spsj/2020/03/13/11031.jpg" alt="Avi-mp4-遗憾-是你大哥阿-DJ大街-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-遗憾-是你大哥阿-DJ大街-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11031)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11030.html" title="Avi-mp4-男人坦荡荡-龙啸-DJ阿远-车载夜店DJ视频">
+							<img src="/upload/spsj/2020/03/13/11030.jpg" alt="Avi-mp4-男人坦荡荡-龙啸-DJ阿远-车载夜店DJ视频">
+							<div class="station-list__title">Avi-mp4-男人坦荡荡-龙啸-DJ阿远-车载夜店DJ视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11030)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11019.html" title="Avi-mp4-爱的路上只有我和你-任贤齐-Djjs-车载DJ舞曲视频">
+							<img src="/upload/spsj/2020/03/13/11019.jpg" alt="Avi-mp4-爱的路上只有我和你-任贤齐-Djjs-车载DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-爱的路上只有我和你-任贤齐-Djjs-车载DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11019)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11018.html" title="Avi-mp4-本色英雄-高进-大壮-Dj金诚-车载派对DJ舞曲视频">
+							<img src="/upload/spsj/2020/03/13/11018.jpg" alt="Avi-mp4-本色英雄-高进-大壮-Dj金诚-车载派对DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-本色英雄-高进-大壮-Dj金诚-车载派对DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11018)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11017.html" title="Avi-mp4-我的新娘-赵旋宇-DJYaha-车载派对DJ舞曲视频">
+							<img src="/upload/spsj/2020/03/13/11017.jpg" alt="Avi-mp4-我的新娘-赵旋宇-DJYaha-车载派对DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-我的新娘-赵旋宇-DJYaha-车载派对DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11017)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11003.html" title="Avi-mp4-失忆-刘崇健-DJ阿超-车载派对舞曲视频">
+							<img src="/upload/spsj/2020/03/13/11003.jpg" alt="Avi-mp4-失忆-刘崇健-DJ阿超-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-失忆-刘崇健-DJ阿超-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11003)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/11002.html" title="Avi-mp4-后继者-任然-Dj翊轩-车载DJ舞曲视频">
+							<img src="/upload/spsj/2020/03/13/11002.jpg" alt="Avi-mp4-后继者-任然-Dj翊轩-车载DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-后继者-任然-Dj翊轩-车载DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(11002)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10997.html" title="Avi-mp4-相思如麻-倪尔萍-DJ伟然-车载派对DJ舞曲视频">
+							<img src="/upload/spsj/2020/02/03/10997.jpg" alt="Avi-mp4-相思如麻-倪尔萍-DJ伟然-车载派对DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-相思如麻-倪尔萍-DJ伟然-车载派对DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10997)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10987.html" title="Avi-mp4-老公你辛苦啦-张怡诺-DJ何鹏-车载派对DJ舞曲视频">
+							<img src="/upload/spsj/2020/02/03/10987.jpg" alt="Avi-mp4-老公你辛苦啦-张怡诺-DJ何鹏-车载派对DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-老公你辛苦啦-张怡诺-DJ何鹏-车载派对DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10987)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10974.html" title="Avi-mp4-只是太爱你-青青-DJ贺仔-车载派对DJ舞曲视频">
+							<img src="/upload/spsj/2020/02/03/10974.jpg" alt="Avi-mp4-只是太爱你-青青-DJ贺仔-车载派对DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-只是太爱你-青青-DJ贺仔-车载派对DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10974)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10962.html" title="Avi-mp4-女人不是喵-刘子璇-DJ何鹏-车载派对DJ舞曲视频">
+							<img src="/upload/spsj/2020/02/03/10962.jpg" alt="Avi-mp4-女人不是喵-刘子璇-DJ何鹏-车载派对DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-女人不是喵-刘子璇-DJ何鹏-车载派对DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10962)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10958.html" title="Avi-mp4-情花朵朵开-蓝琪儿 姚大-DJ阿远-车载美女DJ视频">
+							<img src="/upload/spsj/2020/02/03/10958.jpg" alt="Avi-mp4-情花朵朵开-蓝琪儿 姚大-DJ阿远-车载美女DJ视频">
+							<div class="station-list__title">Avi-mp4-情花朵朵开-蓝琪儿 姚大-DJ阿远-车载美女DJ视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10958)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10956.html" title="Avi-mp4-对你的爱无药可救-门丽-DJ岗岗-车载DJ舞曲视频">
+							<img src="/upload/spsj/2020/02/03/10956.jpg" alt="Avi-mp4-对你的爱无药可救-门丽-DJ岗岗-车载DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-对你的爱无药可救-门丽-DJ岗岗-车载DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10956)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10955.html" title="Avi-mp4-天气让爱变奇怪-张惠春-DJ阿远-车载派对DJ舞曲视频">
+							<img src="/upload/spsj/2020/02/03/10955.jpg" alt="Avi-mp4-天气让爱变奇怪-张惠春-DJ阿远-车载派对DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-天气让爱变奇怪-张惠春-DJ阿远-车载派对DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10955)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10951.html" title="Avi-mp4-放个大招给你看-永彬RyanB-DJMagic DjAtong-车载派对DJ舞曲视频">
+							<img src="/upload/spsj/2020/02/03/10951.jpg" alt="Avi-mp4-放个大招给你看-永彬RyanB-DJMagic DjAtong-车载派对DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-放个大招给你看-永彬RyanB-DJMagic DjAtong-车载派对DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10951)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10945.html" title="Avi-mp4-好几年-刘心-DJ欧东-车载派对DJ舞曲视频">
+							<img src="/upload/spsj/2020/02/03/10945.jpg" alt="Avi-mp4-好几年-刘心-DJ欧东-车载派对DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-好几年-刘心-DJ欧东-车载派对DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10945)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10928.html" title="Avi-mp4-爱太痛-卢润泽-DjDell-车载派对DJ舞曲视频">
+							<img src="/upload/spsj/2020/01/22/10928.jpg" alt="Avi-mp4-爱太痛-卢润泽-DjDell-车载派对DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-爱太痛-卢润泽-DjDell-车载派对DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10928)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10927.html" title="Avi-mp4-把爱清零-钟子炫-DJ京仔-车载派对DJ舞曲视频">
+							<img src="/upload/spsj/2020/01/22/10927.jpg" alt="Avi-mp4-把爱清零-钟子炫-DJ京仔-车载派对DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-把爱清零-钟子炫-DJ京仔-车载派对DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10927)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10925.html" title="Avi-mp4-不该相遇在秋天-程响-DJ笙-车载派对DJ舞曲视频">
+							<img src="/upload/spsj/2020/01/22/10925.jpg" alt="Avi-mp4-不该相遇在秋天-程响-DJ笙-车载派对DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-不该相遇在秋天-程响-DJ笙-车载派对DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10925)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10923.html" title="Avi-mp4-碧海潮生-王琪-DJ志坚-车载派对DJ舞曲视频">
+							<img src="/upload/spsj/2020/01/22/10923.jpg" alt="Avi-mp4-碧海潮生-王琪-DJ志坚-车载派对DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-碧海潮生-王琪-DJ志坚-车载派对DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10923)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10884.html" title="Avi-mp4-美丽的姑娘-云南 宋飞-DJ阿远-车载美女DJ视频">
+							<img src="/upload/spsj/2020/01/07/10884.jpg" alt="Avi-mp4-美丽的姑娘-云南 宋飞-DJ阿远-车载美女DJ视频">
+							<div class="station-list__title">Avi-mp4-美丽的姑娘-云南 宋飞-DJ阿远-车载美女DJ视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10884)"></i></div>
+							</div>
+							</li>				
+	<!-- 视频列表 -->
+                <div class="tab-body station-list">
+                    <ul class="clear-fix">
+					
+							<li>
+							<a href="/shipin/10882.html" title="Avi-mp4-就让我爱你这一回-吴晓欣-车载DJ舞曲视频">
+							<img src="/upload/spsj/2020/01/07/10882.jpg" alt="Avi-mp4-就让我爱你这一回-吴晓欣-车载DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-就让我爱你这一回-吴晓欣-车载DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10882)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10874.html" title="Avi-mp4-像鱼-王贰浪-DJPout小辉-车载派对DJ舞曲视频">
+							<img src="/upload/spsj/2019/12/19/10874.jpg" alt="Avi-mp4-像鱼-王贰浪-DJPout小辉-车载派对DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-像鱼-王贰浪-DJPout小辉-车载派对DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10874)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10866.html" title="Avi-mp4-暗里着迷-刘德华-djpw-车载DJ舞曲视频">
+							<img src="/upload/spsj/2019/12/19/10866.jpg" alt="Avi-mp4-暗里着迷-刘德华-djpw-车载DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-暗里着迷-刘德华-djpw-车载DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10866)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10855.html" title="Avi-mp4-激情退去就随便-寂悸 音萌萌-DJMoon王浩-车载派对舞曲视频">
+							<img src="/upload/spsj/2019/12/05/10855.jpg" alt="Avi-mp4-激情退去就随便-寂悸 音萌萌-DJMoon王浩-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-激情退去就随便-寂悸 音萌萌-DJMoon王浩-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10855)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10852.html" title="Avi-mp4-红玫瑰-张碧晨-DJLeo-车载派对舞曲视频">
+							<img src="/upload/spsj/2019/12/05/10852.jpg" alt="Avi-mp4-红玫瑰-张碧晨-DJLeo-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-红玫瑰-张碧晨-DJLeo-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10852)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10850.html" title="Avi-mp4-曾经爱过的那个人-陈哲-DJcandy-车载DJ舞曲视频">
+							<img src="/upload/spsj/2019/12/05/10850.jpg" alt="Avi-mp4-曾经爱过的那个人-陈哲-DJcandy-车载DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-曾经爱过的那个人-陈哲-DJcandy-车载DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10850)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10845.html" title="Avi-mp4-习惯失眠-黑雄-DJYg-车载DJ舞曲视频">
+							<img src="/upload/spsj/2019/12/05/10845.jpg" alt="Avi-mp4-习惯失眠-黑雄-DJYg-车载DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-习惯失眠-黑雄-DJYg-车载DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10845)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10843.html" title="Avi-mp4-一切随缘-马健涛-DJcandy-车载DJ舞曲视频">
+							<img src="/upload/spsj/2019/12/05/10843.jpg" alt="Avi-mp4-一切随缘-马健涛-DJcandy-车载DJ舞曲视频">
+							<div class="station-list__title">Avi-mp4-一切随缘-马健涛-DJcandy-车载DJ舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10843)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10819.html" title="Avi-mp4-太阳-曲肖冰-DJGeorge-车载派对舞曲视频">
+							<img src="/upload/spsj/2019/11/22/10819.jpg" alt="Avi-mp4-太阳-曲肖冰-DJGeorge-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-太阳-曲肖冰-DJGeorge-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10819)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10804.html" title="Avi-mp4-往事如烟-DJGary龙少-车载派对舞曲视频">
+							<img src="/upload/spsj/2019/11/09/10804.jpg" alt="Avi-mp4-往事如烟-DJGary龙少-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-往事如烟-DJGary龙少-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10804)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10802.html" title="Avi-mp4-大田后生仔-林启得 王玉萌-DJ小柳-车载派对舞曲视频">
+							<img src="/upload/spsj/2019/11/09/10802.jpg" alt="Avi-mp4-大田后生仔-林启得 王玉萌-DJ小柳-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-大田后生仔-林启得 王玉萌-DJ小柳-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10802)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10801.html" title="Avi-mp4-夕阳之歌-梅艳芳-McYy-车载美女DJ视频">
+							<img src="/upload/spsj/2019/11/09/10801.jpg" alt="Avi-mp4-夕阳之歌-梅艳芳-McYy-车载美女DJ视频">
+							<div class="station-list__title">Avi-mp4-夕阳之歌-梅艳芳-McYy-车载美女DJ视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10801)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10799.html" title="Avi-mp4-华人心-广东雨神-DJ欧东-车载派对舞曲视频">
+							<img src="/upload/spsj/2019/11/09/10799.jpg" alt="Avi-mp4-华人心-广东雨神-DJ欧东-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-华人心-广东雨神-DJ欧东-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10799)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10795.html" title="Avi-mp4-生日祝福歌-DJ阿炫-车载派对舞曲视频">
+							<img src="/upload/spsj/2019/11/03/10795.jpg" alt="Avi-mp4-生日祝福歌-DJ阿炫-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-生日祝福歌-DJ阿炫-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10795)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10793.html" title="Avi-mp4-地球人都知道我爱你-周桐同-DJWave-车载美女DJ视频">
+							<img src="/upload/spsj/2019/11/03/10793.jpg" alt="Avi-mp4-地球人都知道我爱你-周桐同-DJWave-车载美女DJ视频">
+							<div class="station-list__title">Avi-mp4-地球人都知道我爱你-周桐同-DJWave-车载美女DJ视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10793)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10776.html" title="Avi-mp4-霜降-赵方婧-Morri3on-车载美女DJ视频">
+							<img src="/upload/spsj/2019/10/18/10776.jpg" alt="Avi-mp4-霜降-赵方婧-Morri3on-车载美女DJ视频">
+							<div class="station-list__title">Avi-mp4-霜降-赵方婧-Morri3on-车载美女DJ视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10776)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10775.html" title="Avi-mp4-爱情剧终-谭沐夏-DJ华仔-车载美女DJ视频">
+							<img src="/upload/spsj/2019/10/18/10775.jpg" alt="Avi-mp4-爱情剧终-谭沐夏-DJ华仔-车载美女DJ视频">
+							<div class="station-list__title">Avi-mp4-爱情剧终-谭沐夏-DJ华仔-车载美女DJ视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10775)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10774.html" title="Avi-mp4-我承认我自卑-杨小壮-DJ何鹏-车载美女DJ视频">
+							<img src="/upload/spsj/2019/10/18/10774.jpg" alt="Avi-mp4-我承认我自卑-杨小壮-DJ何鹏-车载美女DJ视频">
+							<div class="station-list__title">Avi-mp4-我承认我自卑-杨小壮-DJ何鹏-车载美女DJ视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10774)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10773.html" title="Avi-mp4-女人有苦男人不易-秋裤大叔-DJ何鹏-车载美女DJ视频">
+							<img src="/upload/spsj/2019/10/18/10773.jpg" alt="Avi-mp4-女人有苦男人不易-秋裤大叔-DJ何鹏-车载美女DJ视频">
+							<div class="station-list__title">Avi-mp4-女人有苦男人不易-秋裤大叔-DJ何鹏-车载美女DJ视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10773)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10772.html" title="Avi-mp4-兄弟走一个-罗钢-DJ何鹏-车载美女DJ视频">
+							<img src="/upload/spsj/2019/10/18/10772.jpg" alt="Avi-mp4-兄弟走一个-罗钢-DJ何鹏-车载美女DJ视频">
+							<div class="station-list__title">Avi-mp4-兄弟走一个-罗钢-DJ何鹏-车载美女DJ视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10772)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10770.html" title="Avi-mp4-走马-冯提莫-McYaoyao-车载派对热舞视频">
+							<img src="/upload/spsj/2019/10/14/10770.jpg" alt="Avi-mp4-走马-冯提莫-McYaoyao-车载派对热舞视频">
+							<div class="station-list__title">Avi-mp4-走马-冯提莫-McYaoyao-车载派对热舞视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10770)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10769.html" title="Avi-mp4-谁能明白我-林子祥-南宁DJ杰仔-车载派对热舞视频">
+							<img src="/upload/spsj/2019/10/14/10769.jpg" alt="Avi-mp4-谁能明白我-林子祥-南宁DJ杰仔-车载派对热舞视频">
+							<div class="station-list__title">Avi-mp4-谁能明白我-林子祥-南宁DJ杰仔-车载派对热舞视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10769)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10766.html" title="Avi-mp4-大田后生仔-王玉萌-DJ京仔-车载派对舞曲视频">
+							<img src="/upload/spsj/2019/10/14/10766.jpg" alt="Avi-mp4-大田后生仔-王玉萌-DJ京仔-车载派对舞曲视频">
+							<div class="station-list__title">Avi-mp4-大田后生仔-王玉萌-DJ京仔-车载派对舞曲视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i></div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10766)"></i></div>
+							</div>
+							</li>
+							
+							<li>
+							<a href="/shipin/10764.html" title="Avi-mp4-唐人-孙子涵-DJ阿帆-车载夜店美女DJ视频">
+							<img src="/upload/spsj/2019/10/14/10764.jpg" alt="Avi-mp4-唐人-孙子涵-DJ阿帆-车载夜店美女DJ视频">
+							<div class="station-list__title">Avi-mp4-唐人-孙子涵-DJ阿帆-车载夜店美女DJ视频</div>
+							</a>
+							<div class="station-list__foot">
+							<div style="color:#ff0000;"><i class="icon-img note-gary"></i>&nbsp;推荐</div>
+							<div><i class="icon-img download" onclick="tools.downloadBtnsp(10764)"></i></div>
+							</div>
+							</li>				
