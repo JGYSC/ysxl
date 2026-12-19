@@ -27,7 +27,7 @@
       "name": "✨星空教育✨",
       "type": 3, 
       "api":"https://mpimg.cn/down.php/556532ad0fe9b4fa832b486381b95608.js&xkzl",
-    "ext":"./json/初中小四门(＋物理).json"
+    "ext":"https://gh-proxy.com/https://raw.githubusercontent.com/JGYSC/ysxl/main/%E5%B0%8F%E5%9B%9B%E9%97%A8.json"
     },
     {
       "key": "本地",
@@ -106,30 +106,6 @@
       "jar": "https://mpimg.cn/down.php/ea4fa2edbf2d1ab56d36f89bebc97b67.jar&xkzl"
     },
     {
-      "key": "FishConfig",
-      "name": "设置｜中心",
-      "type": 3,
-      "jar": "https://mpimg.cn/down.php/588ce72172910721f122720ac09d6d51.jar&xkzl",
-      "api": "csp_FishConfig"
-    },
-    {
-      "key": "少儿教育",
-      "name": "✨少儿┃教育✨",
-      "type": 3,
-    "jar": "https://mpimg.cn/down.php/588ce72172910721f122720ac09d6d51.jar&xkzl",  
-      "api": "csp_Bili",
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "json": "https://mpimg.cn/down.php/fdf3c5189e8967b971fa4040e1e20798.json&xkzl"
-      }
-    },
-    {
       "key": "小学课堂",
       "name": "✨小学┃课堂✨",
       "type": 3,
@@ -179,8 +155,25 @@
       "ext": {
         "json": "https://mpimg.cn/down.php/423800515e671c122b827c71cf46db2c.json&xkzl"
       }
-    }
-  ],
+    },
+     {
+      "key": "少儿教育",
+      "name": "✨少儿┃教育✨",
+      "type": 3,
+      "api": "csp_Bili",
+   "jar": "https://mpimg.cn/down.php/588ce72172910721f122720ac09d6d51.jar&xkzl",      
+       "style": {
+        "type": "rect",
+        "ratio": 1.597
+      },
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0,
+      "ext": {
+        "json": "https://nos.netease.com/ysf/89370c8ddf36b5e1beb4d71adb921bda.txt"
+      }
+    } 
+     ],
     "parses": [
     {
       "name": "Web聚合",
